@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Affordable Rent-to-Own Condo in Pasig – Urban Deca Homes Ortigas by Miss Jhammella">
+  <meta name="keywords" content="Urban Deca Homes Ortigas, Rent to Own Condo, Miss Jhammella, Pasig Condo, Affordable Housing, JP Homefinders">
+  <meta name="author" content="Miss Jhammella Paragas">
+  <title>Urban Deca Homes Ortigas | Book a Viewing</title>
+  <style>
+    body { font-family: 'Segoe UI', sans-serif; margin: 0; scroll-behavior: smooth; }
+    header, section { padding: 60px 20px; max-width: 1200px; margin: auto; }
+    nav { position: fixed; top: 0; width: 100%; background: #fff; border-bottom: 1px solid #eee; padding: 10px 20px; z-index: 1000; }
+    nav a { margin: 0 15px; text-decoration: none; color: #333; font-weight: bold; }
+    .hero { background: url('https://i.ibb.co/PFWSg4x/deca.jpg') center/cover no-repeat; height: 90vh; display: flex; align-items: center; color: white; text-shadow: 1px 1px 4px black; }
+    .hero h1 { font-size: 3em; }
+    .btn { display: inline-block; background: #d32f2f; color: white; padding: 15px 25px; margin-top: 20px; text-decoration: none; border-radius: 5px; }
+    .lead-form input, .lead-form textarea { width: 100%; padding: 10px; margin: 10px 0; }
+    .lead-form button { background: #1976d2; color: white; padding: 10px 20px; border: none; cursor: pointer; }
+    footer { text-align: center; padding: 20px; background: #f1f1f1; }
+    .section-title { font-size: 2em; color: #d32f2f; margin-bottom: 20px; }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="#about">About Me</a>
+  <a href="#project">Project Overview</a>
+  <a href="#amenities">Amenities</a>
+  <a href="#market">Market Info</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="home">
+  <div>
+    <h1>Urban Deca Homes Ortigas</h1>
+    <p>Affordable Rent-to-Own Condo in Pasig with No Downpayment</p>
+    <a href="#contact" class="btn">Book a Viewing</a>
+  </div>
+</section>
+
+<section id="about">
+  <h2 class="section-title">Good Morning! I’m Miss Jhammella</h2>
+  <p>Accredited Marketing Associate of Urban Deca Homes Ortigas.</p>
+  <p>I help clients find affordable rent-to-own condo units with zero downpayment and flexible payment terms. Let me help you own your dream home today!</p>
+</section>
+
+<section id="project">
+  <h2 class="section-title">Project Overview</h2>
+  <p><strong>Location:</strong> Ortigas Ave. Ext., Brgy. Rosario / Sta. Lucia, Pasig City</p>
+  <p><strong>Developer:</strong> 8990 Holdings</p>
+  <p><strong>Total Towers:</strong> 22 mid-rise buildings across 13 hectares</p>
+  <p><strong>Completion:</strong> Ongoing (Ready-for-Occupancy and Pre-Selling available)</p>
+  
+  <h3>🏡 Unit Types & Pricing (as of 2025)</h3>
+  <ul>
+    <li>2BR-A (35.57 sqm) – ₱2.86M+</li>
+    <li>2BR-B (30.60 sqm) – ₱2.95M+</li>
+    <li>3BR-A (42.07 sqm) – ₱3.1M+</li>
+  </ul>
+
+  <h3>💳 Financing Options</h3>
+  <ul>
+    <li>Reservation Fee: ₱10,000–₱15,000</li>
+    <li>Monthly DP: ₱13,000–₱19,000</li>
+    <li>Amortization: ₱22,000–₱31,000 (Pag-IBIG, bank, or in-house)</li>
+  </ul>
+
+  <a href="#contact" class="btn">Book a Viewing Now</a>
+</section>
+
+<section id="amenities">
+  <h2 class="section-title">✨ Amenities & Lifestyle</h2>
+  <ul>
+    <li>1.3-hectare Central Park</li>
+    <li>Clubhouse, Basketball Court, Jogging Paths</li>
+    <li>Outdoor Gym, Playground, Pet Zones</li>
+    <li>Keycard Access, 24/7 CCTV Security</li>
+    <li>Upcoming Community Mall</li>
+  </ul>
+
+  <h3>🛏️ Accessibility</h3>
+  <ul>
+    <li>5 mins to C5, 20 mins to Ortigas CBD</li>
+    <li>Close to SM East Ortigas, SM Megamall, The Medical City, Ateneo</li>
+    <li>Upcoming MRT-4 Station nearby</li>
+  </ul>
+</section>
+
+<section id="market">
+  <h2 class="section-title">📈 Market Snapshot (Q3 2025)</h2>
+  <ul>
+    <li>Average Sale Price (2BR): ₱2.95M</li>
+    <li>Rental Range (2BR): ₱12k–₱15k/month</li>
+    <li>Monthly Condo Dues: ₱35–₱40/sqm</li>
+    <li>Turnover: 6–12 months</li>
+  </ul>
+
+  <h3>📌 Buyer Tips</h3>
+  <p>Urban Deca Homes offers unbeatable value for its location, but expect high density and basic finishes. I’ll help you choose the best units for your goals – whether you're buying for home or investment.</p>
+</section>
+
+<section id="contact">
+  <h2 class="section-title">📞 Book a Viewing</h2>
+  <p>Get your FREE Buyer Pack with floor plans, updated inventory, and ROI calculator!</p>
+  <form class="lead-form" action="mailto:business.jhammella.paragas@gmail.com" method="post" enctype="text/plain">
+    <input type="text" name="name" placeholder="Your Full Name" required>
+    <input type="email" name="email" placeholder="Your Email Address" required>
+    <input type="tel" name="phone" placeholder="Your Phone Number" required>
+    <textarea name="message" placeholder="Message or viewing request..." rows="5"></textarea>
+    <button type="submit">Submit Inquiry</button>
+  </form>
+
+  <h3>📩 Contact Miss Jhammella</h3>
+  <p><strong>Phone:</strong> 0945 449 6962</p>
+  <p><strong>Email:</strong> business.jhammella.paragas@gmail.com</p>
+  <p><strong>FB:</strong> <a href="https://www.facebook.com/jhem.as.in.gem" target="_blank">Jhammella A. Paragas</a></p>
+  <p><strong>FB Page:</strong> <a href="https://www.facebook.com/profile.php?id=61578933961357" target="_blank">JP Homefinders</a></p>
+</section>
+
+<footer>
+  <p>© 2025 Miss Jhammella | Accredited Marketing Associate of Urban Deca Homes Ortigas</p>
+</footer>
+
+</body>
+</html>
